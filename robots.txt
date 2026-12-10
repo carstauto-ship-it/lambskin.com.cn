@@ -19,4 +19,4 @@ Allow: /wp-admin/admin-ajax.php
 Disallow: /cart/
 Disallow: /checkout/
 
-Sitemap: https://lambskin.com.cn/sitemap.xml
+Sitemap: https://www.lambskin.com.cn/sitemap.xml
