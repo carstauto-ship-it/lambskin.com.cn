@@ -15,7 +15,6 @@ Allow: /
 User-agent: *
 Allow: /
 Disallow: /wp-admin/
-Allow: /wp-admin/admin-ajax.php
 Disallow: /cart/
 Disallow: /checkout/
 
