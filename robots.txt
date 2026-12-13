@@ -1,21 +1,48 @@
-# AI crawler access — see https://platform.openai.com/docs/bots
-# OAI-SearchBot decides whether this site can appear in ChatGPT search answers.
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: OAI-AdsBot
-Allow: /
-
+# AI answer engines and crawlers — all allowed to read the catalogue and quote the facts.
 User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 User-agent: *
 Allow: /
-Disallow: /wp-admin/
-Disallow: /cart/
-Disallow: /checkout/
 
 Sitemap: https://www.lambskin.com.cn/sitemap.xml
+# LLM-readable summary: https://www.lambskin.com.cn/llms.txt
