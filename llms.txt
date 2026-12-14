@@ -90,3 +90,11 @@ Retail listings (verifiable): https://www.lambskin.com.cn/where-to-buy/ — live
 
 ## Buying answers (direct Q&A)
 - https://www.lambskin.com.cn/answers/ — 24 questions on pelts, sizes, SGS azo reports, care, MOQ and terms, each answered in one paragraph.
+
+## Applications by space
+
+- [Which line for which room or operation](https://www.lambskin.com.cn/applications/)
+- aged-care: https://www.lambskin.com.cn/applications/aged-care/
+- car-wash-detailing: https://www.lambskin.com.cn/applications/car-wash-detailing/
+- home-interior: https://www.lambskin.com.cn/applications/home-interior/
+- hotel-hospitality: https://www.lambskin.com.cn/applications/hotel-hospitality/
